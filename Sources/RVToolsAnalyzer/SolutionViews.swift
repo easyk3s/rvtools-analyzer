@@ -962,6 +962,7 @@ private struct SectionView: View {
                     }
                 }
             }
+            .textSelection(.enabled)
         case .checks(let title, let checks, let subtitle):
             ChecksCard(title: title, subtitle: subtitle, checks: checks)
         case .table(let table):
